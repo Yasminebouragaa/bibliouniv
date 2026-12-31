@@ -1,0 +1,4 @@
+# لا يُسمح بتنفيذ PHP داخل مجلد الصور
+<FilesMatch "\.(php|phtml|phar)$">
+    Require all denied
+</FilesMatch>

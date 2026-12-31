@@ -1,0 +1,22 @@
+USE bibliouniv;
+-- أغلفة الكتب
+UPDATE livres SET couverture='livre_01.jpg' WHERE id=1;
+UPDATE livres SET couverture='livre_02.jpg' WHERE id=2;
+UPDATE livres SET couverture='livre_03.jpg' WHERE id=3;
+UPDATE livres SET couverture='livre_04.jpg' WHERE id=4;
+UPDATE livres SET couverture='livre_05.jpg' WHERE id=5;
+UPDATE livres SET couverture='livre_06.jpg' WHERE id=6;
+UPDATE livres SET couverture='livre_07.jpg' WHERE id=7;
+UPDATE livres SET couverture='livre_08.jpg' WHERE id=8;
+UPDATE livres SET couverture='livre_09.jpg' WHERE id=9;
+UPDATE livres SET couverture='livre_10.jpg' WHERE id=10;
+UPDATE livres SET couverture='livre_11.jpg' WHERE id=11;
+UPDATE livres SET couverture='livre_12.jpg' WHERE id=12;
+UPDATE livres SET couverture='livre_13.jpg' WHERE id=13;
+UPDATE livres SET couverture='livre_14.jpg' WHERE id=14;
+UPDATE livres SET couverture='livre_15.jpg' WHERE id=15;
+UPDATE livres SET couverture='livre_16.jpg' WHERE id=16;
+UPDATE livres SET couverture='livre_17.jpg' WHERE id=17;
+UPDATE livres SET couverture='livre_18.jpg' WHERE id=18;
+UPDATE livres SET couverture='livre_19.jpg' WHERE id=19;
+UPDATE livres SET couverture='livre_20.jpg' WHERE id=20;
